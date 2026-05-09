@@ -1,0 +1,30 @@
+{
+  "rids": {
+    "A000000003": { "nameRes": "brand_visa", "color": "#1A1F71" },
+    "A000000004": { "nameRes": "brand_mastercard", "color": "#EB001B" },
+    "A000000010": { "nameRes": "brand_mastercard_china", "color": "#F79E1B" },
+    "A000000025": { "nameRes": "brand_amex", "color": "#006FCF" },
+    "A000000790": { "nameRes": "brand_amex_china", "color": "#006FCF" },
+    "A000000333": { "nameRes": "brand_unionpay", "color": "#00843D" },
+    "A000000371": { "nameRes": "brand_unionpay_international", "color": "#00447C" },
+    "A000000065": { "nameRes": "brand_jcb", "color": "#003087" },
+    "A000000324": { "nameRes": "brand_discover", "color": "#FF6600" },
+    "A000000152": { "nameRes": "brand_diners_club", "color": "#00425A" },
+    "A000000277": { "nameRes": "brand_interac", "color": "#00A650" },
+    "A000000359": { "nameRes": "brand_girocard", "color": "#006CB7" },
+    "A000000384": { "nameRes": "brand_eftpos", "color": "#FF8C00" },
+    "A000000421": { "nameRes": "brand_cartes_bancaires", "color": "#1B3F8B" },
+    "A000000466": { "nameRes": "brand_bancontact", "color": "#005498" },
+    "A000000524": { "nameRes": "brand_rupay", "color": "#0B5BA3" },
+    "A000000632": { "nameRes": "brand_t_union", "color": "#E6007E" },
+    "A000000658": { "nameRes": "brand_mir", "color": "#2E8B57" },
+    "A000000672": { "nameRes": "brand_troy", "color": "#7B2D8E" },
+    "A000000771": { "nameRes": "brand_upi_international", "color": "#5B2D8E" },
+    "A000000860": { "nameRes": "brand_t_union", "color": "#E6007E" },
+    "A000000652": { "nameRes": "brand_bc_card", "color": "#004EA2" },
+    "A000000704": { "nameRes": "brand_napas", "color": "#E31837" },
+    "A000000626": { "nameRes": "brand_kftcic", "color": "#003399" },
+    "A000000776": { "nameRes": "brand_postfinance", "color": "#FFCC00" },
+    "A000000887": { "nameRes": "brand_meeza", "color": "#C8102E" }
+  }
+}

@@ -1,0 +1,305 @@
+{
+  "version": 3,
+  "brands": [
+    {
+      "name": "Visa",
+      "color": "#1A1F71",
+      "rid": "A000000003",
+      "category": "STANDARD_EMV",
+      "aids": [
+        { "aid": "A0000000031010", "label": "Visa Credit" },
+        { "aid": "A0000000032010", "label": "Visa Debit" },
+        { "aid": "A0000000032020", "label": "Visa Electron" },
+        { "aid": "A0000000033010", "label": "Visa Interlink" },
+        { "aid": "A0000000034010", "label": "Visa Payroll" },
+        { "aid": "A0000000035010", "label": "Visa Plus" },
+        { "aid": "A0000000036010", "label": "Visa ATM" },
+        { "aid": "A0000000036020", "label": "Visa ATM" },
+        { "aid": "A0000000038002", "label": "Visa Business" },
+        { "aid": "A0000000038010", "label": "Visa Classic" },
+        { "aid": "A0000000039010", "label": "Visa Purchasing" },
+        { "aid": "A0000000039999", "label": "Visa VPAY" }
+      ]
+    },
+    {
+      "name": "Mastercard",
+      "color": "#F79E1B",
+      "rid": "A000000004",
+      "category": "STANDARD_EMV",
+      "aids": [
+        { "aid": "A0000000041010", "label": "Mastercard Credit" },
+        { "aid": "A0000000042010", "label": "Mastercard PayPass" },
+        { "aid": "A0000000042203", "label": "Mastercard World" },
+        { "aid": "A0000000043010", "label": "Mastercard Debit" },
+        { "aid": "A0000000043060", "label": "Maestro" },
+        { "aid": "A0000000044010", "label": "Mastercard PayPass Credit" },
+        { "aid": "A0000000046000", "label": "Cirrus" },
+        { "aid": "A0000000048002", "label": "Mastercard Corporate" },
+        { "aid": "A0000000049010", "label": "Mastercard Prepaid" }
+      ]
+    },
+    {
+      "name": "Mastercard China",
+      "color": "#EB001B",
+      "rid": "A000000010",
+      "category": "STANDARD_EMV",
+      "aids": []
+    },
+    {
+      "name": "American Express",
+      "color": "#006FCF",
+      "rid": "A000000025",
+      "category": "STANDARD_EMV",
+      "aids": [
+        { "aid": "A00000002500", "label": "American Express" },
+        { "aid": "A00000002501", "label": "American Express" },
+        { "aid": "A0000000250101", "label": "American Express" },
+        { "aid": "A0000000250102", "label": "American Express" },
+        { "aid": "A0000000250103", "label": "American Express" },
+        { "aid": "A0000000250104", "label": "American Express Credit" },
+        { "aid": "A0000000250105", "label": "American Express Credit" },
+        { "aid": "A0000000250106", "label": "American Express" },
+        { "aid": "A0000000250107", "label": "American Express Credit" },
+        { "aid": "A0000000250108", "label": "American Express Credit" },
+        { "aid": "A0000000250109", "label": "American Express Premium" }
+      ]
+    },
+    {
+      "name": "American Express",
+      "color": "#006FCF",
+      "rid": "A000000790",
+      "category": "STANDARD_EMV",
+      "aids": [
+        { "aid": "A0000007900100", "label": "AMEX China" },
+        { "aid": "A0000007900101", "label": "AMEX China" },
+        { "aid": "A0000007900102", "label": "AMEX China" },
+        { "aid": "A0000007900103", "label": "AMEX China" },
+        { "aid": "A0000007900104", "label": "AMEX China Credit" },
+        { "aid": "A0000007900105", "label": "AMEX China Credit" },
+        { "aid": "A0000007900106", "label": "AMEX China" }
+      ]
+    },
+    {
+      "name": "银联",
+      "color": "#00843D",
+      "rid": "A000000333",
+      "category": "STANDARD_EMV",
+      "aids": [
+        { "aid": "A000000333010101", "label": "银联借记卡" },
+        { "aid": "A000000333010102", "label": "银联信用卡" },
+        { "aid": "A000000333010103", "label": "银联准贷记卡" },
+        { "aid": "A000000333010106", "label": "银联预付卡" },
+        { "aid": "A000000333010108", "label": "银联电子现金" }
+      ]
+    },
+    {
+      "name": "专有应用",
+      "nameRes": "brand_transit_card",
+      "color": "#9E9E9E",
+      "rid": "A000000003",
+      "category": "NON_EMV",
+      "fixedColor": true,
+      "hasExpiry": false,
+      "aidPrefix": "A0000000038698",
+      "aids": []
+    },
+    {
+      "name": "UnionPay",
+      "color": "#00447C",
+      "rid": "A000000371",
+      "category": "STANDARD_EMV",
+      "aids": [
+        { "aid": "A0000003710100", "label": "银联国际借记" },
+        { "aid": "A0000003710101", "label": "银联国际借记" },
+        { "aid": "A0000003710102", "label": "银联国际信用" }
+      ]
+    },
+    {
+      "name": "JCB",
+      "color": "#003087",
+      "rid": "A000000065",
+      "category": "STANDARD_EMV",
+      "aids": [
+        { "aid": "A0000000651010", "label": "JCB Credit" },
+        { "aid": "A0000000651011", "label": "JCB Debit" }
+      ]
+    },
+    {
+      "name": "Discover",
+      "color": "#FF6600",
+      "rid": "A000000324",
+      "category": "STANDARD_EMV",
+      "aids": [
+        { "aid": "A0000003241010", "label": "Discover" },
+        { "aid": "A0000003241011", "label": "Discover Debit" },
+        { "aid": "A0000003241014", "label": "Discover" }
+      ]
+    },
+    {
+      "name": "Diners Club",
+      "color": "#8B8B8B",
+      "rid": "A000000152",
+      "category": "STANDARD_EMV",
+      "aids": [
+        { "aid": "A0000001523010", "label": "Diners Club" }
+      ]
+    },
+    {
+      "name": "RuPay",
+      "color": "#0B5BA3",
+      "rid": "A000000524",
+      "category": "STANDARD_EMV",
+      "aids": [
+        { "aid": "A0000005241010", "label": "RuPay" }
+      ]
+    },
+    {
+      "name": "Interac",
+      "color": "#00A650",
+      "rid": "A000000277",
+      "category": "STANDARD_EMV",
+      "aids": [
+        { "aid": "A0000002771010", "label": "Interac Debit" }
+      ]
+    },
+    {
+      "name": "EFTPOS",
+      "color": "#FF8C00",
+      "rid": "A000000384",
+      "category": "STANDARD_EMV",
+      "aids": [
+        { "aid": "A00000038410", "label": "EFTPOS" }
+      ]
+    },
+    {
+      "name": "Girocard",
+      "color": "#006CB7",
+      "rid": "A000000359",
+      "category": "STANDARD_EMV",
+      "aids": [
+        { "aid": "A0000003591010", "label": "Girocard" }
+      ]
+    },
+    {
+      "name": "Bancontact",
+      "color": "#005498",
+      "rid": "A000000466",
+      "category": "STANDARD_EMV",
+      "aids": [
+        { "aid": "A00000046601", "label": "Bancontact" }
+      ]
+    },
+    {
+      "name": "Mir",
+      "color": "#2E8B57",
+      "rid": "A000000658",
+      "category": "STANDARD_EMV",
+      "aids": [
+        { "aid": "A0000006581010", "label": "Mir" }
+      ]
+    },
+    {
+      "name": "Troy",
+      "color": "#7B2D8E",
+      "rid": "A000000672",
+      "category": "STANDARD_EMV",
+      "aids": [
+        { "aid": "A0000006721010", "label": "Troy Credit" },
+        { "aid": "A0000006721011", "label": "Troy Debit" }
+      ]
+    },
+    {
+      "name": "T-Union",
+      "nameRes": "brand_t_union",
+      "color": "#E6007E",
+      "rid": "A000000860",
+      "category": "NON_EMV",
+      "cardNumberTag": "9F0C",
+      "cardNumberOffset": 10,
+      "hasExpiry": false,
+      "aids": [
+        { "aid": "A0000008601001", "label": "交通联合" },
+        { "aid": "A0000008601002", "label": "交通联合" },
+        { "aid": "A0000008601003", "label": "交通联合" },
+        { "aid": "A0000008601004", "label": "交通联合" }
+      ]
+    },
+    {
+      "name": "T-Union",
+      "nameRes": "brand_t_union",
+      "color": "#E6007E",
+      "rid": "A000000632",
+      "category": "NON_EMV",
+      "cardNumberTag": "9F0C",
+      "cardNumberOffset": 10,
+      "hasExpiry": false,
+      "aids": [
+        { "aid": "A000000632010105", "label": "MOT_T_EP" }
+      ]
+    },
+    {
+      "name": "BC Card",
+      "color": "#004EA2",
+      "rid": "A000000652",
+      "category": "STANDARD_EMV",
+      "aids": [
+        { "aid": "A0000006521010", "label": "BC Card" }
+      ]
+    },
+    {
+      "name": "UPI (International)",
+      "color": "#5B2D8E",
+      "rid": "A000000771",
+      "category": "STANDARD_EMV",
+      "aids": [
+        { "aid": "A0000007710100", "label": "UPI International" }
+      ]
+    },
+    {
+      "name": "PostFinance",
+      "color": "#FFCC00",
+      "rid": "A000000776",
+      "category": "STANDARD_EMV",
+      "aids": [
+        { "aid": "A0000007760100", "label": "PostFinance" }
+      ]
+    },
+    {
+      "name": "Meeza",
+      "color": "#C8102E",
+      "rid": "A000000887",
+      "category": "STANDARD_EMV",
+      "aids": [
+        { "aid": "A0000008870100", "label": "Meeza" }
+      ]
+    },
+    {
+      "name": "Cartes Bancaires",
+      "color": "#1B3F8B",
+      "rid": "A000000421",
+      "category": "STANDARD_EMV",
+      "aids": [
+        { "aid": "A0000004210100", "label": "Cartes Bancaires Credit" },
+        { "aid": "A0000004210101", "label": "Cartes Bancaires Debit" }
+      ]
+    },
+    {
+      "name": "NAPAS",
+      "color": "#E31837",
+      "rid": "A000000704",
+      "category": "STANDARD_EMV",
+      "aids": [
+        { "aid": "A0000007040100", "label": "NAPAS" }
+      ]
+    },
+    {
+      "name": "KFTCIC",
+      "color": "#003399",
+      "rid": "A000000626",
+      "category": "STANDARD_EMV",
+      "aids": [
+        { "aid": "A0000006260100", "label": "Korean Domestic" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">路关路钱包</string>
+
+    <!-- Common -->
+    <string name="confirm">确定</string>
+    <string name="cancel">取消</string>
+    <string name="delete">删除</string>
+    <string name="close">关闭</string>
+    <string name="back">返回</string>
+    <string name="unknown">未知</string>
+    <string name="name">名称</string>
+    <string name="error_dialog_title">读取失败</string>
+    <string name="language_system">跟随系统</string>
+    <string name="language_chinese">简体中文</string>
+    <string name="language_english">English</string>
+
+    <!-- Card Brands -->
+    <string name="brand_visa">Visa</string>
+    <string name="brand_mastercard">万事达</string>
+    <string name="brand_mastercard_china">万事网联</string>
+    <string name="brand_amex">美国运通</string>
+    <string name="brand_amex_china">连通</string>
+    <string name="brand_unionpay">银联</string>
+    <string name="brand_unionpay_international">银联国际</string>
+    <string name="brand_pboc">银联(PBOC)</string>
+    <string name="brand_jcb">JCB</string>
+    <string name="brand_discover">Discover</string>
+    <string name="brand_diners_club">Diners Club</string>
+    <string name="brand_interac">Interac</string>
+    <string name="brand_girocard">Girocard</string>
+    <string name="brand_eftpos">EFTPOS</string>
+    <string name="brand_cartes_bancaires">Cartes Bancaires</string>
+    <string name="brand_bancontact">Bancontact</string>
+    <string name="brand_rupay">RuPay</string>
+    <string name="brand_t_union">交通联合</string>
+    <string name="brand_transit_card">专有应用</string>
+    <string name="brand_mir">Mir</string>
+    <string name="brand_troy">Troy</string>
+    <string name="brand_upi_international">UPI International</string>
+    <string name="brand_bc_card">BC Card</string>
+    <string name="brand_napas">NAPAS</string>
+    <string name="brand_kftcic">KFTCIC</string>
+    <string name="brand_postfinance">PostFinance</string>
+    <string name="brand_meeza">Meeza</string>
+    <string name="brand_unknown">未知品牌</string>
+
+    <!-- HomeScreen -->
+    <string name="home_title">路关路钱包</string>
+    <string name="home_settings">设置</string>
+    <string name="home_scan_card">扫描卡片</string>
+    <string name="home_scan_new_card">扫描新卡片</string>
+    <string name="home_scan_hint_title">扫描新卡片</string>
+    <string name="home_scan_hint_message">请将信用卡贴近手机背面的NFC感应区域，等待自动识别。</string>
+    <string name="home_scan_hint_ok">知道了</string>
+    <string name="home_empty_title">还没有添加卡片</string>
+    <string name="home_empty_message">点击下方按钮，使用NFC扫描您的信用卡</string>
+    <string name="home_empty_cta">开始扫描</string>
+    <string name="home_unpin">取消置顶</string>
+    <string name="home_pin">置顶</string>
+    <string name="home_reading">正在读取卡片…</string>
+    <string name="home_bio_title">需要生物识别认证</string>
+    <string name="home_bio_subtitle">请使用指纹或面部识别解锁</string>
+    <string name="home_bio_prompt_title">生物识别认证</string>
+    <string name="home_bio_prompt_subtitle">验证身份以访问您的卡片</string>
+    <string name="home_bio_prompt_cancel">取消</string>
+
+    <!-- CreditCardItem -->
+    <string name="card_expiry_label">有效期</string>
+    <string name="card_pinned_badge">置顶</string>
+
+    <!-- CardDetailSheet -->
+    <string name="card_detail_title">卡片详情</string>
+    <string name="card_detail_brand">卡组织</string>
+    <string name="card_detail_card_number">卡号</string>
+    <string name="card_detail_app_card_number">应用卡号</string>
+    <string name="card_detail_app_label">应用标签</string>
+    <string name="card_detail_expiry">有效期</string>
+    <string name="card_detail_holder">持卡人</string>
+    <string name="card_detail_app_count">支付应用数量</string>
+    <string name="card_detail_app_count_unit"> 个</string>
+    <string name="card_detail_apps_title">支付应用</string>
+    <string name="card_detail_delete_card">删除卡片</string>
+    <string name="card_detail_delete_confirm_title">删除卡片</string>
+    <string name="card_detail_delete_confirm_message">确定要删除这张卡片吗？此操作无法撤销。</string>
+    <string name="card_detail_rename_title">重命名卡片</string>
+    <string name="card_detail_rename_label">卡片名称</string>
+    <string name="card_detail_rename">重命名</string>
+    <string name="card_detail_priority_top">首选</string>
+    <string name="card_detail_priority_format">优先级 %d</string>
+    <string name="card_detail_aid">AID</string>
+    <string name="card_detail_priority">优先级</string>
+    <string name="card_detail_priority_highest">最高</string>
+    <string name="card_detail_priority_lower">低于 #1</string>
+    <string name="card_detail_priority_format_detail">%1$d（%2$s）</string>
+    <string name="card_detail_priority_unspecified">未指定</string>
+    <string name="card_detail_atc">交易计数</string>
+    <string name="card_detail_atc_unit"> 笔</string>
+
+    <!-- SettingsScreen -->
+    <string name="settings_title">设置</string>
+    <string name="settings_security">安全</string>
+    <string name="settings_biometric_lock">生物识别锁</string>
+    <string name="settings_biometric_desc">使用指纹或面容解锁应用</string>
+    <string name="settings_appearance">外观</string>
+    <string name="settings_brand_color">品牌颜色</string>
+    <string name="settings_brand_color_desc">自定义各卡组织的卡片背景色</string>
+    <string name="settings_language">语言</string>
+    <string name="settings_data">数据管理</string>
+    <string name="settings_clear_all">清空所有卡片</string>
+    <string name="settings_clear_all_desc">删除已保存的所有卡片数据</string>
+    <string name="settings_clear_all_confirm">确定要删除所有已保存的卡片吗？此操作无法撤销。</string>
+    <string name="settings_tip_title">提示</string>
+    <string name="settings_tip_message">开启生物识别锁后，每次打开应用都需要验证指纹或面容。关闭后可直接进入应用。</string>
+
+    <!-- BrandColorSettingsScreen -->
+    <string name="brand_color_title">品牌颜色</string>
+    <string name="brand_color_description">每种 AID 前缀对应一个品牌颜色。点击颜色可自定义，长按重置为默认。冷门卡组织首次出现时会自动分配随机颜色。</string>
+    <string name="brand_color_known_brands">已知品牌</string>
+    <string name="brand_color_dynamic_brands">动态发现的品牌</string>
+    <string name="brand_color_reset">重置为默认</string>
+    <string name="brand_color_picker_title">选择颜色 — %s</string>
+    <string name="brand_color_hex_label">十六进制颜色</string>
+    <string name="brand_color_suggested">推荐颜色</string>
+
+    <!-- NfcCardReader errors -->
+    <string name="reader_error_no_iso_dep">卡片不支持 ISO-DEP</string>
+    <string name="reader_error_no_apps">未找到支付应用</string>
+    <string name="reader_error_no_valid_apps">未找到包含卡号的有效应用</string>
+    <string name="reader_error_conditions_not_met">该卡需要先完成一次插卡交易才能使用NFC</string>
+    <string name="reader_error_generic">读卡出错：%s</string>
+
+    <!-- CardViewModel -->
+    <string name="vm_single_card_name_format">%1$s卡</string>
+    <string name="vm_dual_card_name_format">%1$s/%2$s双应用卡</string>
+    <string name="vm_multi_card_name">多个卡组织多应用卡</string>
+    <string name="vm_error_unknown">读卡时发生未知错误</string>
+</resources>
